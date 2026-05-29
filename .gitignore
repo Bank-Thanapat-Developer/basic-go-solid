@@ -1,0 +1,11 @@
+.env
+bin/
+tmp/
+*.exe
+*.out
+*.test
+coverage.out
+.DS_Store
+.idea/
+.vscode/
+.cursor/
